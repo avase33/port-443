@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Port 443, five security games</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Five 3D browser games set in one city. Each one teaches one security idea.">
+<meta property="og:title" content="Port 443, five security games">
+<meta property="og:description" content="Five 3D browser games set in one city. Each one teaches one security idea.">
+<meta property="og:image" content="https://avase33.github.io/port-443/preview.jpg">
+<meta property="og:url" content="https://avase33.github.io/port-443/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Game view"></canvas>
+<div id="poster" class="on"></div>
+<div id="hud" aria-hidden="true"></div>
+<div id="pops" aria-hidden="true"></div>
+<div id="say" role="status"></div>
+<div id="fps" hidden></div>
+<div id="touch" hidden><div id="stick"><i></i></div><div id="btns"></div></div>
+<div id="load"><b></b></div>
+<div id="top"><button id="bpause" type="button" hidden>Pause</button><button id="bsound" type="button">Sound on</button></div>
+
+<main id="menu" class="scr">
+  <h1>Port 443</h1>
+  <p class="sub">Five games in one city. Each one teaches one security idea.</p>
+  <nav id="list" aria-label="Games"></nav>
+  <p id="iline"></p>
+  <div class="act"><button id="play" class="go" type="button">Play</button><span id="ibest"></span></div>
+</main>
+
+<section id="brief" class="scr" hidden>
+  <h2 id="bname"></h2>
+  <p id="btext"></p>
+  <dl id="bkeys"></dl>
+  <div class="act"><button id="bstart" class="go" type="button">Start</button><button class="alt" data-menu type="button">Back to menu</button></div>
+</section>
+
+<section id="pause" class="scr" hidden>
+  <h2>Paused</h2>
+  <div class="act"><button id="presume" class="go" type="button">Resume</button><button id="prestart" class="alt" type="button">Restart</button><button class="alt" data-menu type="button">Back to menu</button></div>
+</section>
+
+<section id="end" class="scr" hidden>
+  <h2 id="ehead"></h2>
+  <p id="eline"></p>
+  <dl id="erows"></dl>
+  <p id="eless"></p>
+  <div class="act"><button id="eagain" class="go" type="button">Play again</button><button id="enext" class="alt" type="button">Next game</button><button id="ecopy" class="alt" type="button">Copy result</button><button class="alt" data-menu type="button">Menu</button></div>
+</section>
+<p id="nogl" class="scr" hidden>This browser cannot show 3D graphics (WebGL 2). Please try a current version of Chrome, Edge, Firefox or Safari.</p>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="kit.js"></script>
+<script src="city.js"></script>
+<script src="exfil.js"></script>
+<script src="flood.js"></script>
+<script src="lure.js"></script>
+<script src="afterhours.js"></script>
+<script src="blast.js"></script>
+<script src="shell.js"></script>
+</body>
+</html>
